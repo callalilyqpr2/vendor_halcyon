@@ -19,25 +19,21 @@ HALCYON_HOST_TIME := $(shell date +"%Y%m%d-%H%M")
 
 HALCYON_BUILD_TYPE ?= Beta
 
-HALCYON_VERSION := CallaLily
+HALCYON_VERSION := Calla
 HALCYON_VERSION_NUMBER := 17.0
 
 ifeq ($(WITH_GMS),true)
    HALCYON_BUILD_VERSION := halcyon_$(HALCYON_BUILD)-$(HALCYON_VERSION_NUMBER)-$(HALCYON_HOST_TIME)-$(HALCYON_BUILD_TYPE)-GMS
    HALCYON_BUILD_NUMBER := $(HALCYON_VERSION).$(HALCYON_VERSION_NUMBER).$(HALCYON_HOST_TIME)-GMS
-   HALCYON_BUILD_VARIANT := gms
 else
    HALCYON_BUILD_VERSION := halcyon_$(HALCYON_BUILD)-$(HALCYON_VERSION_NUMBER)-$(HALCYON_HOST_TIME)-$(HALCYON_BUILD_TYPE)-VANILLA
    HALCYON_BUILD_NUMBER := $(HALCYON_VERSION).$(HALCYON_VERSION_NUMBER).$(HALCYON_HOST_TIME)-VANILLA
-   HALCYON_BUILD_VARIANT := vanilla
 endif
 
 # Halcyon Build information properties
 PRODUCT_PRODUCT_PROPERTIES += \
    ro.halcyon.device=$(HALCYON_BUILD) \
    ro.halcyon.version=$(HALCYON_VERSION_NUMBER) \
-   ro.halcyon.build.date=$(HALCYON_HOST_TIME) \
+   ro.halcyon.build.version=$(HALCYON_BUILD_VERSION) \
    ro.halcyon.build.number=$(HALCYON_BUILD_NUMBER) \
-   ro.halcyon.build.type=$(HALCYON_BUILD_TYPE) \
-   ro.halcyon.build.variant=$(HALCYON_BUILD_VARIANT) \
-   ro.halcyon.build.version=$(HALCYON_BUILD_VERSION)
+   ro.halcyon.build.type=$(HALCYON_BUILD_TYPE)

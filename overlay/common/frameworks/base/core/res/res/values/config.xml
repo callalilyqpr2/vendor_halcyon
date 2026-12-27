@@ -126,27 +126,9 @@
          in hardware. -->
     <bool name="config_setColorTransformAccelerated">true</bool>
 
-    <!-- Control whether Night display is available. This should only be enabled on devices
-         that have a HWC implementation that can apply the matrix passed to setColorTransform
-         without impacting power, performance, and app compatibility (e.g. protected content). -->
-    <bool name="config_nightDisplayAvailable">true</bool>
-
     <!-- Controls the navigation bar interaction mode:
          0: 3 button mode (back, home, overview buttons)
          1: 2 button mode (back, home buttons + swipe up for overview)
          2: gestures only for back, home and overview -->
     <integer name="config_navBarInteractionMode">2</integer>
-
-    <!-- Define device configs on boot -->
-    <string-array name="global_device_configs_override">
-       <!-- Enable app cloning  -->
-       <item>app_cloning/cloned_apps_enabled=true</item>
-       <item>app_cloning/delete_all_app_clones_enabled=true</item>
-       <item>app_cloning/enable_app_cloning_building_blocks=true</item>
-
-       <!-- For SeedVault Backup -->
-       <item>backup_and_restore/backup_transport_future_timeout_millis=900000</item>
-       <item>backup_and_restore/backup_transport_callback_timeout_millis=900000</item>
-    </string-array>
-
 </resources>

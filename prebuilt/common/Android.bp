@@ -16,13 +16,3 @@ prebuilt_addon_d {
     name: "50-halcyon.sh",
     src: "bin/50-halcyon.sh",
 }
-
-android_app_import {
-	name: "Flipendo",
-	apk: "app/Flipendo/Flipendo.apk",
-	certificate: "platform",
-	dex_preopt: {
-		enabled: false,
-	},
-	system_ext_specific: true,
-}

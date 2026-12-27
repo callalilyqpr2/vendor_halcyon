@@ -2,10 +2,6 @@
 PRODUCT_PACKAGES += \
     apns-conf.xml
 
-# Browser
-PRODUCT_PACKAGES += \
-    Kilas
-
 # Binaries
 PRODUCT_PACKAGES += \
     bash \
@@ -41,10 +37,6 @@ PRODUCT_ARTIFACT_PATH_REQUIREMENT_ALLOWED_LIST += \
     system/bin/mount.ntfs \
     system/%/libfuse-lite.so \
     system/%/libntfs-3g.so
-
-# Flipendo
-PRODUCT_PACKAGES += \
-    Flipendo
 
 # Face Unlock
 ifneq ($(TARGET_FACE_UNLOCK_SUPPORTED),false)
@@ -89,20 +81,23 @@ PRODUCT_PACKAGES += \
     LMOFreeform \
     LMOFreeformSidebar
 
-# Nest Launcher
+# Launcher
 ifeq ($(PRODUCT_TYPE), go)
 PRODUCT_PACKAGES += \
-    NestQuickStepGo
+    Launcher3QuickStepGo
 
 PRODUCT_DEXPREOPT_SPEED_APPS += \
-    NestQuickStepGo
+    Launcher3QuickStepGo
 else
 PRODUCT_PACKAGES += \
-    NestQuickStep
+    Launcher3QuickStep
 
 PRODUCT_DEXPREOPT_SPEED_APPS += \
-    NestQuickStep
+    Launcher3QuickStep
 endif
+
+PRODUCT_PACKAGES += \
+    Launcher3Overlay
 
 # Overlays
 PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/halcyon/overlay/no-rro
@@ -114,15 +109,6 @@ PRODUCT_PACKAGES += \
     DocumentsUIOverlay \
     NetworkStackOverlay \
     PermissionControllerOverlay
-
-ifneq ($(WITH_GMS),true)
-PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/halcyon/overlay/backup_transport
-PRODUCT_PACKAGE_OVERLAYS += vendor/halcyon/overlay/backup_transport
-
-PRODUCT_PACKAGES += \
-    Seedvault \
-    SeedvaultSettingsProviderOverlay
-endif
 
 # Procmem
 PRODUCT_PACKAGES_DEBUG += \
@@ -210,10 +196,6 @@ PRODUCT_ARTIFACT_PATH_REQUIREMENT_ALLOWED_LIST += \
 # TouchGestures
 PRODUCT_PACKAGES += \
     TouchGestures
-
-# Updater
-PRODUCT_PACKAGES += \
-    Updater
 
 # Include GMS If exist
 ifeq ($(WITH_GMS),true)
