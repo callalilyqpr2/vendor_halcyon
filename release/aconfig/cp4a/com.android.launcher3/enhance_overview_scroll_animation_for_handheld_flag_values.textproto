@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "enhance_overview_scroll_animation_for_handheld"
+  state: ENABLED
+  permission: READ_ONLY
+}
