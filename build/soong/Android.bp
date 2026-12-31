@@ -18,6 +18,18 @@ bootstrap_go_package {
     pluginFor: ["soong_build"],
 }
 
+bootstrap_go_package {
+    name: "soong-halcyon-launcher",
+    pkgPath: "halcyon/soong/launcher",
+    deps: [
+        "soong-java",
+    ],
+    srcs: [
+        "launcher/launcher.go",
+    ],
+    pluginFor: ["soong_build"],
+}
+
 halcyon_generator {
     name: "generated_kernel_includes",
 
