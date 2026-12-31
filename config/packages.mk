@@ -84,16 +84,16 @@ PRODUCT_PACKAGES += \
 # Launcher
 ifeq ($(PRODUCT_TYPE), go)
 PRODUCT_PACKAGES += \
-    Launcher3QuickStepGo
+    NestQuickStepGo
 
 PRODUCT_DEXPREOPT_SPEED_APPS += \
-    Launcher3QuickStepGo
+    NestQuickStepGo
 else
 PRODUCT_PACKAGES += \
-    Launcher3QuickStep
+    NestQuickStep
 
 PRODUCT_DEXPREOPT_SPEED_APPS += \
-    Launcher3QuickStep
+    NestQuickStep
 endif
 
 PRODUCT_PACKAGES += \
