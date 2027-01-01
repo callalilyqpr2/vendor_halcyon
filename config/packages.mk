@@ -137,8 +137,8 @@ PRODUCT_PACKAGES += \
     sensitive_pn.xml
 
 # SetupWizard
-#PRODUCT_PACKAGES += \
-#    Updater
+PRODUCT_PACKAGES += \
+    Updater
 
 PRODUCT_COPY_FILES += \
     vendor/halcyon/prebuilt/common/etc/init/init.halcyon-updater.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.halcyon-updater.rc
